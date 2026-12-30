@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "criteria": [
+    {
+      "id": "naturalness",
+      "name": "Naturalness",
+      "definitions": {
+        "1": "Sounds synthetic or awkward; hard to listen to.",
+        "2": "Noticeably robotic or stiff in several places.",
+        "3": "Mostly natural, with some stiff or odd moments.",
+        "4": "Natural, with only a few minor awkward spots.",
+        "5": "Fully natural, like ordinary Tagalog speech."
+      }
+    },
+    {
+      "id": "clarity",
+      "name": "Clarity",
+      "definitions": {
+        "1": "Very hard to understand; much of it is unclear.",
+        "2": "Understandable with effort; several parts unclear.",
+        "3": "Mostly clear, though some words need a replay.",
+        "4": "Clear throughout, with only small unclear spots.",
+        "5": "Every word is crisp and easy to follow."
+      }
+    },
+    {
+      "id": "pronunciation",
+      "name": "Pronunciation",
+      "definitions": {
+        "1": "Many words or sounds are pronounced wrongly.",
+        "2": "Frequent pronunciation errors that distract.",
+        "3": "Some errors, but the meaning stays clear.",
+        "4": "Mostly correct, with a few small slips.",
+        "5": "All words pronounced correctly and consistently."
+      }
+    },
+    {
+      "id": "fluency",
+      "name": "Fluency",
+      "definitions": {
+        "1": "Very choppy; long pauses break the flow.",
+        "2": "Frequent pauses or restarts interrupt the speech.",
+        "3": "Fairly smooth, with some hesitation.",
+        "4": "Smooth, with only occasional small hesitations.",
+        "5": "Flows smoothly from start to finish."
+      }
+    }
+  ]
+}

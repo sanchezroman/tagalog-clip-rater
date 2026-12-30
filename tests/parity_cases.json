@@ -1,0 +1,59 @@
+{
+  "criteria": [
+    {"id": "naturalness", "name": "Naturalness", "definitions": {"1": "a", "2": "b", "3": "c", "4": "d", "5": "e"}},
+    {"id": "clarity", "name": "Clarity", "definitions": {"1": "a", "2": "b", "3": "c", "4": "d", "5": "e"}},
+    {"id": "pronunciation", "name": "Pronunciation", "definitions": {"1": "a", "2": "b", "3": "c", "4": "d", "5": "e"}},
+    {"id": "fluency", "name": "Fluency", "definitions": {"1": "a", "2": "b", "3": "c", "4": "d", "5": "e"}}
+  ],
+  "cases": [
+    {
+      "name": "all four scored",
+      "scores": {
+        "naturalness": {"score": 4, "reason": "ok"},
+        "clarity": {"score": 4, "reason": "ok"},
+        "pronunciation": {"score": 5, "reason": "ok"},
+        "fluency": {"score": 4, "reason": "ok"}
+      },
+      "complete": true,
+      "average": 4.25
+    },
+    {
+      "name": "two of four",
+      "scores": {
+        "naturalness": {"score": 4, "reason": "ok"},
+        "clarity": {"score": 2, "reason": "ok"}
+      },
+      "complete": false,
+      "average": null
+    },
+    {
+      "name": "missing reason",
+      "scores": {
+        "naturalness": {"score": 4, "reason": ""},
+        "clarity": {"score": 3, "reason": "ok"},
+        "pronunciation": {"score": 5, "reason": "ok"},
+        "fluency": {"score": 4, "reason": "ok"}
+      },
+      "complete": false,
+      "average": null
+    },
+    {
+      "name": "bad score types",
+      "scores": {
+        "naturalness": {"score": 4.5, "reason": "ok"},
+        "clarity": {"score": true, "reason": "ok"},
+        "pronunciation": {"score": 5, "reason": "ok"},
+        "fluency": {"score": 4, "reason": "ok"}
+      },
+      "complete": false,
+      "average": null
+    },
+    {
+      "name": "empty clip",
+      "scores": {},
+      "complete": false,
+      "average": null,
+      "skipped": true
+    }
+  ]
+}

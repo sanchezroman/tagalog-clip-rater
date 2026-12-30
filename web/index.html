@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tagalog Clip Rater</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>Tagalog Clip Rater</h1>
+    <div id="clipsPath" class="clips-path"></div>
+  </div>
+  <div class="top-actions">
+    <span id="saveStatus" class="save-status" aria-live="polite"></span>
+    <button id="refreshBtn" class="btn ghost" type="button">Refresh</button>
+    <button id="exportBtn" class="btn primary" type="button" disabled>Export report</button>
+  </div>
+</header>
+<div id="banners" class="banners hidden"></div>
+<main class="layout">
+  <aside class="sidebar">
+    <div class="sidebar-head">
+      <span>Clips</span>
+      <span id="clipCount" class="count"></span>
+    </div>
+    <ul id="clipList" class="clip-list"></ul>
+    <div id="clipEmpty" class="empty-note hidden">No clips yet.</div>
+  </aside>
+  <section class="workspace">
+    <div id="workspaceEmpty" class="workspace-empty hidden"></div>
+    <div id="playerPanel" class="panel player-panel hidden">
+      <div class="clip-title" id="clipTitle"></div>
+      <div class="player-row">
+        <button id="playBtn" class="btn" type="button">Play</button>
+        <button id="replayBtn" class="btn" type="button">Replay</button>
+        <div class="progress-wrap">
+          <div class="progress"><div id="progressFill" class="progress-fill"></div></div>
+        </div>
+        <span id="timeLabel" class="time-label">0:00 / 0:00</span>
+      </div>
+      <audio id="audio" preload="metadata"></audio>
+      <div id="audioError" class="error-note hidden"></div>
+    </div>
+    <div id="scoringCards" class="cards"></div>
+    <div id="exportResult" class="export-result hidden"></div>
+  </section>
+</main>
+<script type="module" src="/static/app.mjs"></script>
+</body>
+</html>
